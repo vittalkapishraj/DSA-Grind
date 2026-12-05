@@ -20,3 +20,5 @@ class Solution:
         if list2:
             current.next=list2
         return dummy.next
+
+Solved my first linked list problem by learning what it is conceptually. The concept was easy and i understood it easily but I am struggling with coding part so looking forward to pratice more linked lists questions.
