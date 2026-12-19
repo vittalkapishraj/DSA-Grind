@@ -3,7 +3,7 @@ class Solution:
         k=len(nums)
         nums[:]=set(nums)
         nums[:]=sorted(list(nums))
-        l=len(nums)-k
+        l=k-len(nums)
         for i in range(l):
             nums.append(0)
-        return k
+        return k-l
